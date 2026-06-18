@@ -1,21 +1,12 @@
-# Multi-Semester CGPA Calculater 
+# Multi-Semester CGPA Calculator
 
-A clean, text-based C++ Command Line Interface (CLI) application built to track individual semester courses and forecast long-term cumulative academic performance.
+An interactive C++ application built to track individual semester courses and forecast long-term cumulative academic performance.
 
-## Features
-- **Dynamic Course Logging:** Utilizes custom `struct` definitions and dynamic `std::vector` containers to record an arbitrary number of subjects per semester without hardcoded limits.
-- **Precision Calculation:** Implements explicit data-type casting during GPA calculation to protect floating-point precision and avoid integer truncation errors.
-- **Weighted Cumulative Forecasting:** Computes real-time global CGPA updates across multiple semesters by analyzing historical credit weightage rather than simple averaging.
+## Available Versions
+* **CLI Version (`CGPAtracker.cpp`)**: A clean, text-based command-line interface.
+* **GUI Version (`main.cpp`)**: An interactive graphical user interface dashboard.
 
-## Core Concepts Applied
-- Structured Data Types (`struct`)
-- Dynamic Arrays (`std::vector`)
-- User Input/Output Streams (`iostream`)
-- Type Casting & Mathematical Precision Management
-
-## How to Run
-Compile and run the source code using any standard C++ compiler:
-
-```bash
-g++ CGPAtracker.cpp -o forecaster
-./forecaster
+## Requirements & Running the Code
+* **Language**: C++17 or higher
+* **Environment**: Best compiled and run inside Microsoft Visual Studio. 
+* To run either version, simply open the respective `.cpp` file in your IDE and build/run the project.
